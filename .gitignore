@@ -1,0 +1,11 @@
+data/raw/
+node_modules/
+.DS_Store
+.build/
+dist/
+*.xcodeproj/xcuserdata/
+Sources/Quran/Resources/quran.json
+build/
+
+# The app is published as a GitHub release, not in git.
+*.dmg
