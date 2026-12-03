@@ -1745,6 +1745,15 @@ fn about(ui: &mut Ui, p: &Palette) {
     ui.painter().text(
         r.center(),
         Align2::CENTER_CENTER,
+        "This app is free, made as sadaqah jariyah. If it benefits you, please remember us in your dua.",
+        text::SMALL.font(),
+        p.ink_2,
+    );
+    ui.add_space(8.0);
+    let (r, _) = ui.allocate_exact_size(vec2(ui.available_width(), 16.0), Sense::hover());
+    ui.painter().text(
+        r.center(),
+        Align2::CENTER_CENTER,
         "No accounts, no tracking. The network is used only for recitation.",
         text::SMALL.font(),
         p.ink_3,

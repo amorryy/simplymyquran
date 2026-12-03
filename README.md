@@ -153,6 +153,13 @@ the code behind simplymybible.com, under the MIT licence. Its crates keep their 
 - **Fonts** (Amiri Quran, Inter, Literata) are under the SIL Open Font License; see
   [`desktop/LICENSES`](desktop/LICENSES/README.md).
 
+## Sadaqah jariyah
+
+This app is free, made as sadaqah jariyah. If it benefits you, please remember us in your dua.
+
+> رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ
+> Our Lord, accept this from us. You are the All-Hearing, the All-Knowing. (2:127)
+
 ## Licence
 
 The code is MIT ([`LICENSE`](LICENSE)). The MIT licence covers the code only, not the texts above.

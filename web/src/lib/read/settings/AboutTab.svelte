@@ -43,6 +43,12 @@
 	{/each}
 </div>
 
+<div class="dua">
+	<p class="ar" lang="ar" dir="rtl">رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ</p>
+	<p>Our Lord, accept this from us. You are the All-Hearing, the All-Knowing. (2:127)</p>
+	<p>This app is free, made as sadaqah jariyah. If it benefits you, please remember us in your dua.</p>
+</div>
+
 <p class="privacy">No accounts or cookies. The site counts page views anonymously, and your notes stay in this browser.</p>
 
 <style>
@@ -121,6 +127,25 @@
 	.v {
 		color: var(--ink-2);
 		font: var(--type-small);
+	}
+
+	.dua {
+		margin-top: 32px;
+		color: var(--ink-2);
+		font: var(--type-small);
+		text-align: center;
+	}
+
+	.dua p {
+		margin: 0;
+	}
+
+	.dua .ar {
+		margin-bottom: 4px;
+		font-family: var(--font-arabic);
+		font-size: 22px;
+		line-height: 2;
+		color: var(--ink);
 	}
 
 	.privacy {

@@ -6,6 +6,12 @@
 	let { children }: { children?: Snippet } = $props();
 </script>
 
+<aside class="dua">
+	<p class="ar" lang="ar" dir="rtl">رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ</p>
+	<p>Our Lord, accept this from us. You are the All-Hearing, the All-Knowing. (2:127)</p>
+	<p>This app is free, made as sadaqah jariyah. If it benefits you, please remember us in your dua.</p>
+</aside>
+
 <footer class="footer">
 	<div class="brand">
 		<img src="/icon.png" width="20" height="20" alt="" />
@@ -27,6 +33,28 @@
 </footer>
 
 <style>
+	.dua {
+		max-width: 640px;
+		margin: 0 auto;
+		padding: 48px 24px 40px;
+		text-align: center;
+		color: var(--muted);
+		font-size: 13px;
+		line-height: 1.6;
+	}
+
+	.dua p {
+		margin: 0;
+	}
+
+	.dua .ar {
+		margin-bottom: 8px;
+		font-family: 'Amiri Quran Landing', serif;
+		font-size: 22px;
+		line-height: 2;
+		color: var(--fg);
+	}
+
 	.footer {
 		display: flex;
 		align-items: center;
