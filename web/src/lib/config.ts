@@ -16,8 +16,8 @@ export const NAME = 'Quran';
 /** The website's name. Every title ends with it; it is og:site_name and the WebSite in the JSON-LD. */
 export const SITE_NAME = 'Simply My Quran';
 
-/** The app has no public repository: links to one are left out while this is empty. */
-export const REPO_URL = '';
+/** The public repository; links to it are left out while this is empty. */
+export const REPO_URL = 'https://github.com/amorryy/simplymyquran';
 
 /** Where every Download button points. */
 export const DOWNLOAD_URL = `/Quran-${VERSION}.dmg`;

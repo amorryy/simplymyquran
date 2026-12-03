@@ -255,6 +255,7 @@
 	description={data.description}
 	path={data.path}
 	crumbs={data.crumbs}
+	chapter={data.chapter}
 	noindex={app.isLive(s.translation)}
 />
 

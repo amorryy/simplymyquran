@@ -1,0 +1,39 @@
+# Simply My Quran
+
+> A free Quran reader for the Mac and the web. Every surah has the Arabic text, a transliteration and an English translation, verse by verse, with recitation. There are 16 English translations, from Saheeh International to The Clear Quran. The text comes from Tanzil (tanzil.net). The site has no ads and asks for no account.
+
+Each surah is at /read/<translation>/<surah>, for example /read/sahih/al-kahf. Each verse in Saheeh International is at /read/sahih/<surah>/<verse>, for example /read/sahih/al-baqarah/255. Every page is plain HTML: the Arabic, the transliteration and the translation are all in the page.
+
+## Reading the Quran
+
+- [The Quran in English, Saheeh International](https://simplymyquran.com/read/sahih): all 114 surahs
+- [Surah Al-Fatiha (The Opening)](https://simplymyquran.com/read/sahih/al-fatiha): surah 1, 7 verses
+- [Surah Al-Baqarah (The Cow)](https://simplymyquran.com/read/sahih/al-baqarah): surah 2, 286 verses
+- [Ayatul Kursi (Al-Baqarah 2:255)](https://simplymyquran.com/read/sahih/al-baqarah/255)
+- [The last two verses of Al-Baqarah (2:285)](https://simplymyquran.com/read/sahih/al-baqarah/285) and [2:286](https://simplymyquran.com/read/sahih/al-baqarah/286)
+- [Surah Al-Kahf (The Cave)](https://simplymyquran.com/read/sahih/al-kahf): surah 18, 110 verses
+- [Surah Yasin](https://simplymyquran.com/read/sahih/yasin): surah 36, 83 verses
+- [Surah Ar-Rahman (The Beneficent)](https://simplymyquran.com/read/sahih/ar-rahman): surah 55, 78 verses
+- [Surah Al-Waqi'ah (The Inevitable)](https://simplymyquran.com/read/sahih/al-waqiah): surah 56, 96 verses
+- [Surah Al-Mulk (The Sovereignty)](https://simplymyquran.com/read/sahih/al-mulk): surah 67, 30 verses
+
+## Translations
+
+- [Saheeh International](https://simplymyquran.com/read/sahih)
+- [Pickthall](https://simplymyquran.com/read/pickthall)
+- [Yusuf Ali](https://simplymyquran.com/read/yusufali)
+- [The Clear Quran (Talal Itani)](https://simplymyquran.com/read/itani)
+- [Hilali & Khan](https://simplymyquran.com/read/hilali)
+- [Wahiduddin Khan](https://simplymyquran.com/read/wahiduddin)
+- The other ten are listed in the [sitemap](https://simplymyquran.com/sitemap.xml).
+
+## The Mac app
+
+- [Quran for Mac](https://simplymyquran.com/): a free, native reader for Apple silicon Macs on macOS 11 or later, signed and notarized by Apple
+- [Download](https://simplymyquran.com/download)
+- [Source code on GitHub](https://github.com/amorryy/simplymyquran): MIT licence, a fork of bible-rs
+
+## Optional
+
+- [Support](https://simplymyquran.com/support)
+- [Privacy](https://simplymyquran.com/privacy)

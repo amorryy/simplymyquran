@@ -72,7 +72,8 @@ export const load: PageLoad = async ({ params }) => {
 			title: verseTitle(label, text, NAMED_VERSES[`${index}:${verse.number}`]),
 			description: clip(`${NAMED_VERSES[`${index}:${verse.number}`] ?? label} in Arabic, transliteration and English: ${text}`, DESCRIPTION),
 			path: versePath(c.books, id, index, verse.number),
-			crumbs: crumbs(info, book, verse.number)
+			crumbs: crumbs(info, book, verse.number),
+			chapter: index
 		},
 		label,
 		info,

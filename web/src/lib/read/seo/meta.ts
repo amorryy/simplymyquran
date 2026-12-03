@@ -3,7 +3,7 @@
  * breadcrumbs and their JSON-LD, made the same way for a chapter (the reader itself), a verse, a
  * book and a translation. Absolute URLs come from SITE_URL.
  */
-import { SITE_NAME, SITE_URL } from '#lib/config.js';
+import { REPO_URL, SITE_NAME, SITE_URL } from '#lib/config.js';
 import { bookPath, translationPath } from '../books';
 import type { Book, Run } from '../core';
 import { SURAHS } from '../quran/grid';
@@ -120,6 +120,18 @@ export interface PageMeta {
 	image?: string;
 	/** The page's questions and answers, shown on it, as a FAQPage too. */
 	faq?: { question: string; answer: string }[];
+	/** The surah the page is about (0-based), named in the JSON-LD as the page's subject. */
+	chapter?: number;
+}
+
+/** One plain sentence of fact about a surah: "Surah Al-Kahf (The Cave) is the 18th surah …". */
+export function surahFact(index: number): string {
+	const s = SURAHS[index];
+	if (!s) return '';
+	const n = index + 1;
+	const th = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] ?? 'th';
+	const place = s.revelation.toLowerCase() === 'medinan' ? 'Medina' : 'Mecca';
+	return `Surah ${s.name} (${s.meaning}) is the ${n}${th} surah of the Quran. It was revealed in ${place} and has ${s.verses} verses.`;
 }
 
 /** The page as a WebPage of the site, with its breadcrumb trail: a <script> for the <head>. */
@@ -129,7 +141,22 @@ export function jsonLd(page: PageMeta): string {
 	const graph = {
 		'@context': 'https://schema.org',
 		'@graph': [
-			{ '@type': 'WebSite', '@id': site, url: `${SITE_URL}/`, name: SITE_NAME, inLanguage: 'en' },
+			{
+				'@type': 'WebSite',
+				'@id': site,
+				url: `${SITE_URL}/`,
+				name: SITE_NAME,
+				inLanguage: 'en',
+				publisher: { '@id': `${SITE_URL}/#org` }
+			},
+			{
+				'@type': 'Organization',
+				'@id': `${SITE_URL}/#org`,
+				name: SITE_NAME,
+				url: `${SITE_URL}/`,
+				logo: `${SITE_URL}/icon.png`,
+				...(REPO_URL ? { sameAs: [REPO_URL] } : {})
+			},
 			{
 				'@type': 'WebPage',
 				'@id': url,
@@ -138,6 +165,17 @@ export function jsonLd(page: PageMeta): string {
 				description: page.description,
 				inLanguage: 'en',
 				isPartOf: { '@id': site },
+				...(page.chapter !== undefined && SURAHS[page.chapter]
+					? {
+							about: {
+								'@type': 'CreativeWork',
+								name: `Surah ${SURAHS[page.chapter].name}`,
+								alternateName: [SURAHS[page.chapter].meaning, SURAHS[page.chapter].arabic],
+								description: surahFact(page.chapter),
+								isPartOf: { '@type': 'Book', name: 'The Quran' }
+							}
+						}
+					: {}),
 				breadcrumb: { '@id': `${url}#breadcrumb` }
 			},
 			...(page.faq?.length

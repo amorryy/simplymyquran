@@ -11,11 +11,11 @@
 		noindex?: boolean;
 	}
 
-	let { title, description, path, crumbs, image, faq, tabTitle, type = 'article', noindex = false }: Props =
+	let { title, description, path, crumbs, image, faq, chapter, tabTitle, type = 'article', noindex = false }: Props =
 		$props();
 
 	const url = $derived(`${SITE_URL}${path}`);
-	const ld = $derived(jsonLd({ title, description, path, crumbs, faq }));
+	const ld = $derived(jsonLd({ title, description, path, crumbs, faq, chapter }));
 </script>
 
 <svelte:head>
